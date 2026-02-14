@@ -1,0 +1,124 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef3f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Main title */
+.main-title {
+  margin: 20px;
+  font-size: 28px;
+}
+
+/* Container */
+.container {
+  width: 700px;
+  margin-bottom: 40px;
+}
+
+/* Card style */
+.card {
+  background-color: #dce8f2;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 2px solid #b5c9d9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+/* Profile card */
+.profile-card {
+  text-align: center;
+}
+
+/* Profile image */
+.profile-img {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+  border: 4px solid #5b8db8;
+}
+
+/* Job */
+.job {
+  color: #444;
+  font-style: italic;
+  margin-top: 5px;
+}
+
+/* Headings */
+h3 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+/* Lists */
+ul {
+  margin-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Social links */
+.socials a {
+  text-decoration: none;
+  margin-right: 15px;
+  color: #1d6fa5;
+  font-weight: bold;
+}
+
+.socials a:hover {
+  color: #0a3f63;
+}
+
+/* Body */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #eef3f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center; /* 👉 kol lektiba fi wost */
+}
+
+/* Container */
+.container {
+  width: 700px;
+  margin-bottom: 40px;
+}
+
+/* Card */
+.card {
+  background-color: #dce8f2;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  border: 2px solid #b5c9d9;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+  text-align: center; /* 👉 contenu card fi wost */
+}
+
+/* Lists */
+ul {
+  list-style-position: inside; /
